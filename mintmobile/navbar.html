@@ -1,0 +1,75 @@
+<html>
+<style>
+    html {
+        background-color:#436397;
+        background-attachment: fixed;
+    }
+
+    body {
+        margin: 0;
+        padding: 0;
+    }
+
+    * {
+        font-family: 'helvetica';
+    }
+
+    @font-face {
+    font-family: "Carosello";
+    src: url('/css/Carosello-Regular.otf');
+    }
+
+
+    #navbar {
+        position: fixed;
+        z-index: 1;
+        top: 10px;
+        background-color: white;
+        height: 50px;
+        width: 98%;
+        left: 50%;
+        transform: translate(-50%);
+        border-radius: 5px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo {
+        font-family: 'Carosello';
+        font-size: 40px;
+        color: #4b5c78;
+        margin-left: 20px;
+    }
+
+    .alink {
+        margin-right: 10px;
+    }
+
+    #navbar a {
+        color: #263347;
+        padding: 14px;
+        text-decoration: none;
+        transition: 0.1s ease;
+        font-size: 20px;
+        font-weight: 600;
+    }
+
+    #navbar a:hover {
+        color: rgb(90, 120, 170);
+        cursor: pointer;
+    }
+</style>
+
+<body>
+    <div id="navbar">
+        <p class="logo">Mint Mobile</p>
+        <div class="alink">
+            <a href="index.php">Login</a>
+            <a href="product.php">Product</a>
+            <a href="about.html">About</a>
+        </div>
+    </div>
+</body>
+
+</html>

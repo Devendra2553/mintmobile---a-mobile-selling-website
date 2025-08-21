@@ -1,0 +1,300 @@
+
+body {
+    background-color:#436397;
+    background-attachment: fixed;
+    font-family: 'Calibri';
+    color: white;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.greeting {
+    position: fixed;
+    background-color: rgb(25, 42, 72);
+    width: 95%;
+    padding: 10px;
+    padding-inline: 20px;
+    font-family: 'Eras ITC';
+    font-weight: 600;
+    border-radius: 5px;
+    text-align: center;
+    font-size: 30px;
+    top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.main-logo{
+    font-size: 30;
+    font-family: 'Harlow Solid';
+}
+
+.switch{
+    font-weight: 600;
+    font-size: 20;
+    font-family: 'Calibri';
+    background-color: white;
+    color: #263347;
+    border-radius: 3px;
+    padding: 5px;
+    padding-inline: 10px;
+    border: none;
+    cursor: pointer;
+    transition: 0.5s ease;
+}
+
+.switch:hover{
+    transform: translateX(5px);
+}
+
+.extra {
+    margin-top: 80px;
+    height: auto;
+    width: 80%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+input,
+textarea {
+    outline: none;
+    border: none;
+    resize: none;
+}
+
+.container {
+    margin-bottom: 50px;
+    margin-inline: 0;
+    border-radius: 5px;
+    color: #263347;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    margin: 30px;
+    text-align: center;
+    height: 270px;
+    width: 500px;
+    border-radius: 3px;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto;
+    background-color: white;
+    box-shadow: 0px 6px 5px 0px rgba(0, 0, 0, 0.3);
+}
+
+.name {
+    width: 460px;
+    height: 20px;
+    padding: 10px;
+    margin: 10px;
+    border: none;
+    border-radius: 3px;
+    grid-column: 1 / span 2;
+    color: white;
+    background-color: #828282;
+    transition: 0.1s ease;
+    text-align: left;
+    display: flex;
+    justify-content: space-between;
+}
+
+.add-name{
+    border: none;
+    outline: none;
+    padding: 10px;
+    border-radius: 0%;
+}
+
+.form-name{
+    width: 452px;
+    border: solid rgb(25, 42, 72);
+    background-color: white;
+    margin-bottom: 15px;
+}
+
+.product-image, .update-image {
+    height: 150px;
+    width: 150px;
+    padding: 5px;
+    border:solid #828282;
+    margin: 10px;
+    margin-right: 5px;
+    margin-top: -5px;
+    margin-bottom: 0;
+    border-radius: 3px;
+}
+
+.update-image{
+    height: 135.5px;
+    width: 140px;
+    border: solid rgb(25, 42, 72);
+}
+
+img{
+    height: 140px;
+    margin-top: -3px;
+}
+
+.content {
+    height: 130px;
+    width: 290px;
+    padding: 10px;
+    margin: 10px;
+    margin-right: 5px;
+    margin-top: -5px;
+    margin-bottom: 0;
+    text-align: left;
+    text-shadow: 10px;
+    background-color: #828282;
+    border-radius: 3px;
+}
+
+.add-content{
+    padding: 5px;
+    padding-left: 10px;
+    background-color: white;
+    border: solid rgb(25, 42, 72);
+    height: 150px;
+    width: 310px;
+}
+
+.input-img{
+    cursor: pointer;
+    border: solid rgb(25, 42, 72);
+    width: 90px;
+    position: absolute;
+    margin-bottom: -55px;
+    padding-top: 55px;
+    padding-bottom: 55px;
+    padding-left: 25px;
+    padding-right: 115px;
+}
+
+.add-img{
+    position: relative;
+}
+
+.updt-img{
+    border: none;
+    margin-top: 10.5vh;
+    margin-left: 2vh;
+}
+
+.edit-img{
+    height: 135px;
+    width: 135px;
+}
+
+.edit-content {
+    margin-left: -70px;
+}
+
+.btn{
+    border: none;
+    margin: 10px;
+    border-radius: 3px;
+    color: white;
+    background-color: #828282;
+    transition: 0.1s ease;
+}
+
+.btn-add {
+    width: 478px;
+    height: 40px;
+    border: solid rgb(25, 42, 72);
+    background-color: white;
+    color: rgb(25, 42, 72);
+    grid-column: 1 / span 2;
+}
+
+.btn-update,
+.btn-delete {
+    width: 230px;
+    height: 40px;
+}
+
+.btn:hover {
+    cursor: pointer;
+    background-color: #2d2d2d88;
+}
+
+.btn-add:hover {
+    color: white;
+    background-color: rgb(25, 42, 72);;
+}
+
+
+/* Users  */
+
+.table-title { 
+    padding: 10px;
+    font-weight: 600;
+    font-size: 18px;
+    background-color: aliceblue;
+}
+
+table {
+    margin-top: 100px;
+    color: #4b5c78;
+}
+
+td,th {
+    background-color: aliceblue;
+    padding: 5px;
+    padding-inline: 10px;
+    font-size: 20px;
+}
+
+th{
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.manage{
+    color: white;
+    background-color:#5b759e;
+    margin: 5px;
+    padding: 10px;
+    border-radius: 3px;
+    border: none;
+    cursor: pointer;
+}
+
+.manage:hover{
+    background-color:#364a69;
+}
+
+form {
+    margin-top: 15px;
+    padding: 20px;
+    padding-inline: 30px;
+    border-radius: 5px;
+    background-color: aliceblue;
+    display: grid;
+}
+
+input{
+    padding: 5px;
+    padding-inline: 10px;
+    margin-bottom: 10px;
+    border: solid #27364e 1px;
+    border-radius: 5px;
+    resize: none;
+    outline: none;
+}
+
+label {
+    color: #27364e;
+    margin: 5px;
+}

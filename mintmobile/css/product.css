@@ -1,0 +1,142 @@
+.product-section {
+    padding-top: 1px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.product-greet {
+    height: 40px;
+    width: 90%;
+    background-color: rgb(25, 42, 72);
+    color: white;
+    border-radius: 5px;
+    font-family: 'Eras ITC';
+    margin-top: 100px;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logout{
+    color:#263347;
+    font-size: 17px;
+    font-weight: 600;
+    background-color: white;
+    margin: 5px;
+    padding: 7px;
+    padding-inline: 15px;
+    border-radius: 3px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.logout:hover{
+    transform: translateX(5px);
+}
+
+.container {
+    margin-bottom: 50px;
+    margin-inline: 0;
+    border-radius: 5px;
+    color: #263347;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.card {
+    text-align: center;
+    height: 310px;
+    width: 520px;
+    border-radius: 3px;
+    display: grid;
+    grid-template-columns: auto auto;
+    grid-template-rows: auto;
+    background-color: #344359;
+    margin: 30px;
+    /* box-shadow: 0px 6px 5px 0px rgba(0, 0, 0, 0.3); */
+}
+
+.name {
+    width: 480px;
+    height: 30px;
+    padding: 10px;
+    margin: 10px;
+    margin-bottom: 15px;
+    border-radius: 3px;
+    grid-column: 1 / span 2;
+    color: rgb(38, 56, 88);
+    background-color:rgb(255, 255, 255);
+    display: flex;
+    justify-content: space-between;
+}
+
+.product-image {
+    height: 160px;
+    width: 160px;
+    padding: 5px;
+    background-color:rgb(255, 255, 255);
+    color: rgb(38, 56, 88);
+    margin: 10px;
+    margin-right: 5px;
+    margin-top: -5px;
+    margin-bottom: 0;
+    border-radius: 3px;
+}
+
+img{
+    height: 150px;
+    margin: 5px;
+}
+
+.content {
+    height: 156px;
+    width: 295px;
+    padding: 7px;
+    margin: 10px;
+    margin-right: 5px;
+    margin-top: -5px;
+    margin-bottom: 0;
+    text-align: left;
+    margin-left: -320px;
+    background-color:rgb(255, 255, 255);
+    color: rgb(38, 56, 88);
+    font-weight: 400;
+    border-radius: 3px;
+}
+
+.name, .btn-add{
+    font-size: 25px;
+    font-weight: 600;
+}
+
+.btn-add {
+    width: 500px;
+    height: 50px;
+    grid-column: 1 / span 2;
+}
+
+.btn{
+    border: none;
+    margin: 10px;
+    border-radius: 3px;
+    color: white;
+    background-color: #ffc400;
+    color: #263347;
+    transition: 0.1s ease;
+}
+
+.btn:hover {
+    box-shadow: 0px 8px 0px 0px rgba(0, 0, 0, 0.3);
+    transform: translateY(-5px);
+    cursor: pointer;
+}
+
+.btn:active {
+    box-shadow: 0px 0px 0px 0px rgba(0, 0, 0, 0.7);
+    transform: translateY(0px);
+}
